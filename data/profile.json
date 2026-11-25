@@ -1,7 +1,7 @@
 {
   "name": "Sai Teja Erukude",
   "slug": "sai-teja",
-  "role": "Data Scientist | Trustworthy AI & Security Researcher",
+  "role": "Senior Data Scientist | Trustworthy AI & Security Researcher",
   "location": "Wichita, Kansas",
   "status": "Building safe, trustworthy AI systems and finding vulnerabilities before they become incidents",
   "photo": {
@@ -10,7 +10,7 @@
   },
   "hero": {
     "meta": "Wichita, Kansas - Trustworthy AI - AI Security",
-    "command": "Data scientist, AI builder & security researcher",
+    "command": "Senior data scientist, AI builder & security researcher",
     "headline": "I build, evaluate, and break AI systems.",
     "summary": "With the goal of making them more useful, trustworthy, and secure."
   },
@@ -18,7 +18,7 @@
     "path": "~/sai-teja/profile.json",
     "prompt": "sai@portfolio ~ $ cat profile.json",
     "data": {
-      "role": "Data Scientist | Trustworthy AI & Security Researcher",
+      "role": "Senior Data Scientist | Trustworthy AI & Security Researcher",
       "years": "7+",
       "publications": "15",
       "peer_reviews": "74+",
@@ -112,7 +112,7 @@
     "facts": [
       {
         "label": "current role",
-        "value": "Data Scientist, Koch Ag & Energy Solutions"
+        "value": "Senior Data Scientist, Koch Ag & Energy Solutions"
       },
       {
         "label": "education",

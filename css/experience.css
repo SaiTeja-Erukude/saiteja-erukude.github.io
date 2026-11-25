@@ -69,6 +69,79 @@
     line-height: 1.5;
 }
 
+.career-history {
+    margin-top: 10px;
+    font-size: .875rem;
+    line-height: 1.5;
+}
+
+.career-history summary {
+    display: inline-flex;
+    min-height: 34px;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid rgba(8, 126, 148, .34);
+    border-radius: 6px;
+    background: var(--accent-soft);
+    padding: 5px 10px;
+    color: var(--accent);
+    font-weight: 500;
+    cursor: pointer;
+    list-style: none;
+    transition: background-color .15s, border-color .15s;
+}
+
+.career-history summary::-webkit-details-marker {
+    display: none;
+}
+
+.career-history summary::after {
+    content: '+';
+    width: 1em;
+    font-family: var(--mono);
+    text-align: center;
+}
+
+.career-history[open] summary::after {
+    content: '\2212';
+}
+
+.career-history summary:hover {
+    border-color: var(--accent);
+    background: var(--surface);
+}
+
+.career-history[open] summary {
+    border-color: var(--accent);
+}
+
+.career-history summary:focus-visible {
+    outline: 3px solid rgba(8, 126, 148, .3);
+    outline-offset: 3px;
+}
+
+.career-history-list {
+    display: grid;
+    gap: 3px;
+    margin-top: 6px;
+}
+
+.career-history-list > div {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 10px;
+}
+
+.career-history-list dt {
+    color: var(--ink);
+    font-weight: 500;
+}
+
+.career-history-list dd {
+    margin: 0;
+    color: var(--muted);
+}
+
 .experience-summary {
     max-width: 900px;
     margin-top: 10px;

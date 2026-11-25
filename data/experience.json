@@ -1,11 +1,14 @@
 {
   "items": [
     {
-      "role": "Data Scientist",
+      "role": "Senior Data Scientist",
       "organization": "Koch Ag & Energy Solutions",
       "location": "Wichita, KS",
       "period": "May 2024 - Present",
-      "progression": "Data Scientist Co-op · May–Dec 2024 → Data Scientist · Jan 2025",
+      "previousRoles": [
+        { "role": "Data Scientist", "period": "Jan 2025–Nov 2026" },
+        { "role": "Data Scientist Co-op", "period": "May–Dec 2024" }
+      ],
       "summary": "I build and operate production AI and data products at Koch Ag & Energy Solutions. My work spans operational reliability, market intelligence, secure software delivery, and digital transformation.",
       "outcomes": [
         "7+ · Business-critical initiatives led",

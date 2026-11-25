@@ -6,6 +6,22 @@
         return items.map((item) => `<span class="tag">${escapeHtml(item)}</span>`).join("");
     }
 
+    function renderRoleHistory(item) {
+        if (item.previousRoles?.length) {
+            return `<details class="career-history">
+                <summary>Earlier roles</summary>
+                <dl class="career-history-list">
+                    ${item.previousRoles.map((previous) => `<div>
+                        <dt>${escapeHtml(previous.role)}</dt>
+                        <dd>${escapeHtml(previous.period)}</dd>
+                    </div>`).join("")}
+                </dl>
+            </details>`;
+        }
+
+        return item.progression ? `<p class="career-progression">${escapeHtml(item.progression)}</p>` : "";
+    }
+
     function renderOutcomes(outcomes) {
         if (!outcomes?.length) return "";
 
@@ -55,11 +71,12 @@
                 <div class="experience-details">
                     <h2>${escapeHtml(item.role)}</h2>
                     <p class="organization">${escapeHtml(item.organization)}</p>
-                    ${item.progression ? `<p class="career-progression">${escapeHtml(item.progression)}</p>` : ""}
+                    ${item.previousRoles?.length ? "" : renderRoleHistory(item)}
                     <p class="experience-summary">${escapeHtml(item.summary)}</p>
                     ${renderOutcomes(item.outcomes)}
                     ${item.tags?.length ? `<div class="tag-list">${renderTags(item.tags)}</div>` : ""}
                     ${item.period.toLowerCase().includes("present") ? renderHighlights(item.highlights) : ""}
+                    ${item.previousRoles?.length ? renderRoleHistory(item) : ""}
                 </div>
             </article>
         `).join("")}</div>`;
