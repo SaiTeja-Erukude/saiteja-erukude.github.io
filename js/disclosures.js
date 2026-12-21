@@ -92,7 +92,8 @@
             { label: "Critical", value: cves.filter((item) => item.severity.toLowerCase() === "critical").length, kind: "critical" },
             { label: "High", value: cves.filter((item) => item.severity.toLowerCase() === "high").length, kind: "high" },
             { label: "Patched", value: `${cves.filter((item) => typeof item.fixed === "string" && item.fixed.trim()).length}/${cves.length}`, kind: "patched" },
-            { label: "Package downloads", value: `≈${new Intl.NumberFormat("en", { notation: "compact", maximumFractionDigits: 2 }).format(totalDownloads)}`, kind: "downloads" }
+            { label: "Upstream fixes authored", value: cves.filter((item) => item.authoredFix && item.fixed).length, kind: "patched" },
+            { label: "Package downloads", value: `≈${new Intl.NumberFormat("en", { notation: "compact", maximumFractionDigits: 0 }).format(totalDownloads)}`, kind: "downloads" }
         ];
 
         metricsRoot.innerHTML = metrics.map((metric) => `
@@ -138,12 +139,13 @@
             .map(({ item }) => item);
 
         root.innerHTML = `<div class="disclosures-list">${sortedDisclosures.map((item) => `
-            <article class="disclosure-card">
+            <article class="disclosure-card" id="${escapeHtml(item.cve)}">
                 <div class="disclosure-header">
                     <div><p class="disclosure-id">${escapeHtml(item.cve)}</p><h2>${escapeHtml(item.title)}</h2></div>
                     <span class="severity severity-${escapeHtml(item.severity.toLowerCase())}">${escapeHtml(item.severity)}</span>
                 </div>
                 ${renderDates(item)}
+                ${item.authoredFix ? '<p class="fix-credit">Authored upstream fix</p>' : ""}
                 <p class="disclosure-description">${escapeHtml(item.description)}</p>
                 ${renderFacts(item)}
                 ${renderDetails(item)}

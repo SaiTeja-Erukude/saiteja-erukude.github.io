@@ -44,12 +44,28 @@
     min-width: 0;
 }
 
-.experience-details h2 {
+.experience-details h2,
+.experience-details h3,
+.experience-section-title {
     color: var(--ink);
     font-size: clamp(1.18rem, 1.8vw, 1.42rem);
     font-weight: 600;
     letter-spacing: -.03em;
     line-height: 1.22;
+}
+
+.education-section {
+    margin-top: 28px;
+}
+
+.experience-section-title {
+    margin-bottom: 18px;
+}
+
+.education-link {
+    margin-top: 10px;
+    color: var(--accent);
+    font-size: .84rem;
 }
 
 .experience-details .organization {

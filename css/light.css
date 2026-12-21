@@ -55,14 +55,6 @@
     line-height: 1.12;
 }
 
-.home-summary {
-    max-width: 680px;
-    margin-top: 13px;
-    color: var(--text);
-    font-size: .98rem;
-    line-height: 1.65;
-}
-
 .home-achievements {
     border-top: 1px solid var(--line);
     padding: 14px 0;
@@ -178,7 +170,7 @@
     max-width: 920px;
 }
 
-.home-adventure-heading > div > p {
+.home-adventure-heading > p {
     color: var(--accent);
     font-family: var(--mono);
     font-size: var(--small-label-size, .65rem);
@@ -195,13 +187,6 @@
     font-weight: 600;
     letter-spacing: -.045em;
     line-height: 1.08;
-}
-
-.home-adventure-heading > p {
-    margin-top: 12px;
-    color: var(--text);
-    font-size: .94rem;
-    line-height: 1.6;
 }
 
 .adventure-grid {
@@ -296,6 +281,21 @@
         grid-template-columns: 1fr;
         gap: 20px;
     }
+    .home-achievements:not([hidden]) {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .home-achievement:nth-child(3) {
+        padding-left: 0;
+        border-left: 0;
+    }
+
+    .home-achievement:nth-child(n+3) {
+        border-top: 1px solid var(--line);
+        padding-top: 12px;
+        margin-top: 8px;
+    }
 }
 
 @media (max-width: 720px) {
@@ -321,7 +321,8 @@
 
 @media (max-width: 560px) {
     .home-achievement,
-    .home-achievement:first-child {
+    .home-achievement:first-child,
+    .home-achievement:nth-child(3) {
         grid-template-columns: 1fr;
         grid-template-rows: auto 1fr;
         align-items: start;

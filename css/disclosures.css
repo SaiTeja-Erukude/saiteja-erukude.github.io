@@ -62,6 +62,62 @@
     margin: 0 5px;
 }
 
+.security-impact {
+    margin-top: 24px;
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+}
+
+.security-impact h2 {
+    color: var(--ink);
+    font-size: clamp(1.25rem, 2vw, 1.5rem);
+    font-weight: 600;
+    line-height: 1.25;
+}
+
+.security-impact p {
+    margin-top: 8px;
+    color: var(--text);
+    font-size: .89rem;
+    line-height: 1.6;
+}
+
+.security-impact p a {
+    color: var(--accent);
+}
+
+.security-impact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.security-impact-item {
+    min-width: 0;
+    padding: 16px;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--surface);
+}
+
+.security-impact-item h3 {
+    color: var(--ink);
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.security-impact .reference-list {
+    margin-top: 12px;
+}
+
+.fix-credit {
+    margin-top: 8px;
+    color: #28713f;
+    font-size: .8rem;
+    font-weight: 600;
+}
+
 .disclosures-list {
     display: grid;
     gap: 14px;
@@ -69,6 +125,7 @@
 
 .disclosure-card {
     position: relative;
+    scroll-margin-top: 100px;
     overflow: hidden;
     border: 1px solid var(--line);
     border-radius: var(--radius);

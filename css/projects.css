@@ -2,6 +2,28 @@
     padding-bottom: 8px;
 }
 
+.project-adoption {
+    margin: 18px 0 24px;
+    padding: 13px 16px;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--surface);
+    color: var(--text);
+    font-size: .88rem;
+}
+
+.project-adoption strong {
+    margin-right: 5px;
+    color: var(--accent);
+    font-size: 1.25rem;
+}
+
+.project-adoption small {
+    display: block;
+    color: var(--muted);
+    font-size: .73rem;
+}
+
 .project-link,
 .model-link {
     display: inline-flex;

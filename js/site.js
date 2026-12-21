@@ -33,7 +33,7 @@
             posters: count("poster")
         };
         counts.papers = counts.journals + counts.conferences + counts.theses;
-        counts.publications = counts.papers + counts.books;
+        counts.publications = counts.journals + counts.conferences;
         return counts;
     }
 

@@ -79,7 +79,25 @@
                     ${item.previousRoles?.length ? renderRoleHistory(item) : ""}
                 </div>
             </article>
-        `).join("")}</div>`;
+        `).join("")}</div>
+        <section class="education-section" aria-labelledby="education-title">
+            <h2 id="education-title" class="experience-section-title">Education</h2>
+            <div class="experience-list">
+                ${experience.education.map((item) => `
+                    <article class="experience-item">
+                        <div class="experience-rail">
+                            <span class="period">${escapeHtml(item.period)}</span>
+                            <p class="experience-location"><i class="fas fa-location-dot" aria-hidden="true"></i>${escapeHtml(item.location)}</p>
+                        </div>
+                        <div class="experience-details">
+                            <h3>${escapeHtml(item.degree)}</h3>
+                            <p class="organization">${escapeHtml(item.institution)}</p>
+                            <p class="experience-summary">${escapeHtml(item.summary)}</p>
+                            ${item.link ? `<p class="education-link"><a href="${escapeHtml(item.link.href)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.link.label)} <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a></p>` : ""}
+                        </div>
+                    </article>`).join("")}
+            </div>
+        </section>`;
     } catch (error) {
         renderError(root, "Experience details could not be loaded.");
         console.error(error);

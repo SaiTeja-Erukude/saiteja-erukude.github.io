@@ -145,6 +145,7 @@
         const data = await loadJson("data/projects.json");
         root.innerHTML = `
             <p class="command-copy-status" role="status" aria-live="polite" aria-atomic="true"></p>
+            <p class="project-adoption"><strong>${escapeHtml(data.adoption.value)}</strong> ${escapeHtml(data.adoption.description)} <small>As of ${escapeHtml(data.adoption.asOf)}</small></p>
             ${renderEcosystem(data.ecosystem)}
             ${renderCardSection("tools-title", "Standalone Python tools", "Security, evaluation & data quality", "Published on PyPI", data.tools.map(renderToolCard).join(""))}
             ${renderCardSection("ollama-title", "Fine-tuned Ollama models", "Specialized models for local workflows", "Available on Ollama", data.models.map((model) => renderModelCard(model, "Fine-tuned model")).join(""))}

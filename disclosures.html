@@ -32,12 +32,56 @@
         <section class="page-heading">
             <p class="page-eyebrow">Security research</p>
             <h1>Responsible Disclosures</h1>
-            <p>Coordinated vulnerability disclosures protecting millions across Python and AI/ML ecosystems.</p>
+            <p>Independent vulnerability research in Python and AI/ML software.</p>
         </section>
         <section class="disclosures-overview" id="disclosures-overview" aria-label="Disclosure metrics" hidden>
             <dl class="disclosure-metrics" id="disclosure-metrics"></dl>
+            <p class="disclosure-metrics-note">Severity uses CVSS v3.1. Package downloads measure software distribution. Individual user and vulnerable installation counts are unknown.</p>
         </section>
         <section class="page-content" id="disclosures-grid" aria-label="Security disclosures"></section>
+        <section class="security-impact" aria-labelledby="impact-title">
+            <h2 id="impact-title">Upstream fixes &amp; downstream impact</h2>
+            <p>My fixes for <a href="#CVE-2026-57845">Hugging Face Datasets</a>, <a href="#CVE-2026-53995">MLflow</a>, and <a href="#CVE-2026-93349">Frictionless</a> shipped in official releases, with public release-note attribution from Hugging Face Datasets and MLflow.</p>
+            <div class="security-impact-grid">
+                <article class="security-impact-item">
+                    <h3>Red Hat</h3>
+                    <p>Five security errata cover 29 CVE-specific fixed-release records for Hugging Face Datasets and MLflow.</p>
+                    <div class="reference-list"><a href="https://access.redhat.com/security/cve/cve-2026-53995" target="_blank" rel="noopener noreferrer"><span>MLflow CVE advisory</span><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div>
+                </article>
+                <article class="security-impact-item">
+                    <h3>Acceldata &amp; DataHub Cloud</h3>
+                    <p>Acceldata backported my MLflow fix, and DataHub Cloud incorporated the patched version.</p>
+                    <div class="reference-list">
+                        <a href="https://github.com/acceldata-io/mlflow/pull/10" target="_blank" rel="noopener noreferrer"><span>Acceldata backport</span><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                        <a href="https://docs.datahub.com/docs/managed-datahub/release-notes/v_2_5_0" target="_blank" rel="noopener noreferrer"><span>DataHub release notes</span><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                    </div>
+                </article>
+                <article class="security-impact-item">
+                    <h3>NVIDIA &amp; AWS</h3>
+                    <p>MLflow security updates in NeMo Automodel, Kumo Engine, and SageMaker containers. AWS cited CVE-2026-53995.</p>
+                    <div class="reference-list">
+                        <a href="https://github.com/NVIDIA-NeMo/Automodel/pull/5129" target="_blank" rel="noopener noreferrer"><span>NeMo Automodel</span><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                        <a href="https://github.com/NVIDIA/kumo-engine/pull/591" target="_blank" rel="noopener noreferrer"><span>Kumo Engine</span><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                        <a href="https://github.com/aws/deep-learning-containers/pull/7096" target="_blank" rel="noopener noreferrer"><span>SageMaker containers</span><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                        <a href="https://github.com/aws/deep-learning-containers/pull/6960" target="_blank" rel="noopener noreferrer"><span>AWS CVE reference</span><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                        <a href="https://docs.aws.amazon.com/dlami/latest/devguide/aws-deep-learning-ami-gpupt214oss-ul2604-2026-11-09.html" target="_blank" rel="noopener noreferrer"><span>AWS release notes</span><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <section class="security-impact" aria-labelledby="coverage-title">
+            <h2 id="coverage-title">Independent media coverage</h2>
+            <div class="reference-list">
+                <a href="https://dailysecurityreview.com/resources/hugging-face-datasets-flaw-lets-malicious-pickle-files-run-code/" target="_blank" rel="noopener noreferrer"><span>Daily Security Review</span><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                <a href="https://securityonline.info/hugging-face-datasets-rce-cve-2026-57845-poc/" target="_blank" rel="noopener noreferrer"><span>Daily CyberSecurity</span><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                <a href="https://linuxsecurity.com/news/security-trends/python-flaws-ai-vulnerability-research-linux" target="_blank" rel="noopener noreferrer"><span>LinuxSecurity</span><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                <a href="https://cyber-threat.net/huggingface-datasets-cve-2026-57845-pickle/" target="_blank" rel="noopener noreferrer"><span>Cyber-Threat.net</span><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+            </div>
+        </section>
+        <section class="security-impact" aria-labelledby="methodology-title">
+            <h2 id="methodology-title">Discovery methodology</h2>
+            <p>My <a href="https://doi.org/10.3390/electronics15204727" target="_blank" rel="noopener noreferrer">published hybrid method</a> combines automated screening and two fine-tuned language models to assess technical plausibility, novelty, and security significance. I verify attacker control, reachability, impact, and reproducibility before disclosure.</p>
+        </section>
     </main>
     <footer>
         <p>&copy; 2026 Sai Teja Erukude. All rights reserved.</p>

@@ -1,8 +1,13 @@
 {
+  "adoption": {
+    "value": "400,000+",
+    "asOf": "December 2026",
+    "description": "Combined downloads and pulls of my open-source tools and models across PyPI, Ollama, and Hugging Face."
+  },
   "ecosystem": {
     "eyebrow": "Featured ecosystem",
-    "name": "RAI Check Kit",
-    "description": "A modular Trustworthy AI suite for fairness, drift, data quality, robustness, compliance, vision, LLM and RAG security, and agent trace audits. Exports HTML reports with shared CI risk gates.",
+    "name": "RAI Check",
+    "description": "An open-source evaluation suite for traditional machine learning, deep learning, generative AI, and agentic AI. It brings security, safety, fairness, robustness, explainability, and data-quality assessments into a common audit workflow, with auditable reports and risk-based CI gates.",
     "install": "pip install \"rai-check-kit[all]\"",
     "tags": [
       "Trustworthy AI",
@@ -43,7 +48,7 @@
       },
       {
         "name": "rai-check-genai",
-        "purpose": "LLM, RAG, and agent safety, security, and trace audits",
+        "purpose": "Prompt injection, potentially poisoned retrieval content, tenant isolation, permissions, allowed tool usage, and agent trace audits",
         "href": "https://pypi.org/project/rai-check-genai/"
       }
     ]
@@ -137,7 +142,7 @@
   "models": [
     {
       "name": "vulnerability-researcher",
-      "description": "Fine-tuned Qwen 3.5 35B model for reviewing vulnerability findings, reducing false positives, and producing structured security triage.",
+      "description": "Fine-tuned Qwen 3.5 35B model that assesses whether suspected vulnerabilities are technically plausible and supports evidence-based triage in my published discovery methodology.",
       "command": "ollama run erukude/vulnerability-researcher:35b",
       "tags": [
         "Vulnerability research",
@@ -148,7 +153,7 @@
     },
     {
       "name": "cve-expert",
-      "description": "Fine-tuned DeepSeek-R1 70B model for CVE-worthiness review, exploit-path analysis, and structured vulnerability triage.",
+      "description": "Fine-tuned DeepSeek-R1 70B model that assesses the novelty and security significance of suspected vulnerabilities before manual verification and responsible disclosure.",
       "command": "ollama run erukude/cve-expert:70b",
       "tags": [
         "CVE triage",

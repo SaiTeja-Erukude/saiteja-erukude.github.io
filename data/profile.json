@@ -3,7 +3,7 @@
   "slug": "sai-teja",
   "role": "Senior Data Scientist | Trustworthy AI & Security Researcher",
   "location": "Wichita, Kansas",
-  "status": "Building safe, trustworthy AI systems and finding vulnerabilities before they become incidents",
+  "status": "Building secure enterprise AI and researching software supply chain vulnerabilities",
   "photo": {
     "src": "images/sai/me.jpg",
     "alt": "Sai Teja Erukude"
@@ -11,8 +11,7 @@
   "hero": {
     "meta": "Wichita, Kansas - Trustworthy AI - AI Security",
     "command": "Senior data scientist, AI builder & security researcher",
-    "headline": "I build, evaluate, and break AI systems.",
-    "summary": "With the goal of making them more useful, trustworthy, and secure."
+    "headline": "I build secure AI systems and research the vulnerabilities that put them at risk."
   },
   "terminalProfile": {
     "path": "~/sai-teja/profile.json",
@@ -20,8 +19,8 @@
     "data": {
       "role": "Senior Data Scientist | Trustworthy AI & Security Researcher",
       "years": "7+",
-      "publications": "15",
-      "peer_reviews": "74+",
+      "publications": "13",
+      "peer_reviews": "127",
       "focus": [
         "trustworthy AI",
         "AI security",
@@ -49,8 +48,13 @@
     },
     {
       "source": "research",
-      "label": "Publications",
-      "href": "research.html"
+      "label": "Scholarly publications",
+      "href": "research.html#papers-title"
+    },
+    {
+      "source": "downloads",
+      "label": "Open-source downloads & pulls",
+      "href": "projects.html"
     }
   ],
   "details": [
@@ -111,19 +115,18 @@
     "title": "Industry & research.",
     "facts": [
       {
-        "label": "current role",
-        "value": "Senior Data Scientist, Koch Ag & Energy Solutions"
+        "label": "graduate education",
+        "value": "M.S. Computer Science, Kansas State University (4.0/4.0 GPA)"
       },
       {
-        "label": "education",
-        "value": "M.S. Computer Science, Kansas State University"
+        "label": "academic service",
+        "value": "127 peer-review rounds across 96 unique manuscripts (December 2026)"
       }
     ],
     "paragraphs": [
-      "With 7 years of experience building enterprise data solutions, I work at the intersection of applied AI, trustworthy AI, and AI security. My work spans AI evaluation, fairness, explainability, and vulnerability research.",
-      "I’m particularly interested in the gap between AI capability and trust: understanding where systems fail, how they can be exploited, and how to detect and mitigate bias. These questions guide my work toward making AI systems more reliable, understandable, and secure.",
-      "My security research has resulted in eight published CVEs across widely used open-source projects. Alongside my industry work, I contribute through research publications, scientific peer review, and open-source development.",
-      "I’m passionate about building the technical foundations, tools, and practices that enable organizations to adopt AI responsibly — without treating security, fairness, and explainability as afterthoughts."
+      "At Koch Ag & Energy Solutions, I architect and expand the shared enterprise AI foundation and lead the development of secure, reliable AI systems for industrial operations and business decision-making.",
+      "In my independent research, I developed a vulnerability discovery methodology combining automated screening, two specialized language models, and human verification. By December 2026, this work had resulted in seven released fixes, including three upstream security patches I authored.",
+      "My academic research also examines model bias, reliability, and explainability. I created RAI Check, an open-source suite that helps developers assess security, fairness, and robustness across machine learning, generative AI, and agentic AI systems."
     ],
     "loop": [
       "discover",
@@ -135,8 +138,7 @@
   },
   "adventure": {
     "eyebrow": "Beyond the work",
-    "title": "Always looking for the next challenge.",
-    "description": "Away from AI and research, I enjoy adventure sports—from skydiving and bungee jumping to kayaking and parasailing.",
+    "title": "Chasing the next adventure.",
     "items": [
       {
         "label": "Skydiving",
@@ -164,8 +166,35 @@
       }
     ]
   },
+  "researchProfile": {
+    "asOf": "December 2026",
+    "service": {
+      "reviewRounds": 127,
+      "manuscripts": 96,
+      "journals": 18,
+      "conferences": 7,
+      "appliedSoftComputingReviews": 53,
+      "hackathonEvaluations": 120,
+      "journalNames": ["Applied Soft Computing", "Pattern Recognition", "Artificial Intelligence Review", "International Journal of Human-Computer Interaction"],
+      "profileUrl": "https://www.webofscience.com/wos/author/record/LUY-8596-2024"
+    },
+    "writing": [
+      {
+        "title": "DZone",
+        "description": "12 published technical articles sharing practical AI and engineering knowledge.",
+        "href": "https://dzone.com/users/5431914/erukude.html",
+        "linkLabel": "Author profile"
+      },
+      {
+        "title": "SD Times",
+        "description": "AI-assisted vulnerability discovery should become part of secure software development.",
+        "href": "https://sdtimes.com/security/ai-assisted-vulnerability-discovery-should-become-part-of-secure-software-development/",
+        "linkLabel": "Read article"
+      }
+    ]
+  },
   "connect": {
     "headline": "Start with an email.",
-    "description": "Email is the most direct way to reach me about research, applied AI, data systems, or professional opportunities."
+    "description": "Email is the most direct way to reach me about AI security research, software supply chain security, trustworthy AI evaluation, or professional collaboration."
   }
 }

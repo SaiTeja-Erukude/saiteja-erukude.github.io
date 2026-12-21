@@ -7,9 +7,9 @@
     "number": "Application No. 202641014301",
     "link": "https://iprsearch.ipindia.gov.in/PublicSearch/PublicationSearch/ApplicationStatus",
     "priorityDate": "Feb 10, 2026",
-    "status": "India (IPO) · Complete Specification",
+    "status": "Pending examination · FER issued and response filed",
     "tags": ["Predictive Orchestration", "Multimodal Video", "Resource Management"],
-    "description": "A computer-implemented video-assessment system that adaptively orchestrates resources and resolves conflicts across multi-modal analysis under constrained conditions such as unstable networks, limited battery life, thermal limits, and real-time behavioral-analysis demands."
+    "description": "As primary inventor, I developed a method that anticipates deteriorating hardware and network conditions, coordinates competing resource demands, and adapts communication channels to preserve information for dependable video assessment and communication."
   },
   {
     "title": "Hybrid Vulnerability Discovery in the Wild: Automated Screening, Fine-Tuned LLMs, and Four Published CVEs",
@@ -18,7 +18,7 @@
     "year": "Oct 2026",
     "venue": "Electronics, MDPI, 15(20), 4727",
     "tags": ["Vulnerability Discovery", "Fine-Tuned LLMs", "Coordinated Vulnerability Disclosure"],
-    "description": "Combines automated screening, and fine-tuned LLMs to discover vulnerabilities in open-source software. A study of 400 packages yielded 13 validated critical or high-severity findings, with four CVEs published by September 2026.",
+    "description": "Introduces my hybrid methodology combining automated screening, two fine-tuned language models with distinct review roles, and manual validation. A study of 400 packages yielded 13 validated findings and four CVEs by the paper's September 2026 cutoff.",
     "link": "https://doi.org/10.3390/electronics15204727",
     "linkLabel": "Paper"
   },
@@ -34,12 +34,12 @@
     "linkLabel": "Paper"
   },
   {
-    "title": "Advanced AI Techniques for Cybersecurity: Concepts, Architectures, And Emerging Trends",
+    "title": "Advanced AI Techniques for Cybersecurity: Concepts, Architectures, and Emerging Trends",
     "category": "book",
     "year": "Mar 2026",
     "venue": "Notion Press",
     "tags": ["AI-driven Cybersecurity", "Automated Defense"],
-    "description": "Overview of how AI and machine learning are making cybersecurity more proactive, adaptive, and resilient through intelligent threat detection, automated defense, and emerging security innovations.",
+    "description": "Co-authored a book exploring how AI and machine learning enable proactive and adaptive cybersecurity through intelligent threat detection, automated defense, and emerging security techniques.",
     "links": [
       { "label": "Amazon", "href": "https://www.amazon.com/dp/B0GVG3BWB8" },
       { "label": "Notion Press", "href": "https://notionpress.com/in/read/advanced-ai-techniques-for-cybersecurity-concepts-architectures-and-emerging-trends" }
@@ -50,7 +50,7 @@
     "scholarLink": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=j9Iggx8AAAAJ&citation_for_view=j9Iggx8AAAAJ:4DMP91E08xMC",
     "category": "conference",
     "year": "Jan 2026",
-    "venue": "Springer Nature",
+    "venue": "Proceedings of the International Conference on Data Science and Applications (ICDSA), Springer, pp. 185–197",
     "tags": ["Cybersecurity Threats", "AI-Enhanced Scams", "Adversarial AI"],
     "description": "This work analyzes emerging AI-driven cybersecurity threats and defenses, presenting a taxonomy of risks and highlighting the need for explainable and regulation-aware security solutions.",
     "link": "https://doi.org/10.1007/978-3-032-10783-1_14",
@@ -60,8 +60,8 @@
     "title": "CornViT: A Multi-Stage Convolutional Vision Transformer Framework for Hierarchical Corn Kernel Analysis",
     "scholarLink": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=j9Iggx8AAAAJ&citation_for_view=j9Iggx8AAAAJ:aqlVkmm33-oC",
     "category": "journal",
-    "year": "Dec 2025",
-    "venue": "Computers, MDPI",
+    "year": "2026 (online Dec 2025)",
+    "venue": "Computers, MDPI, 15(1), 2",
     "tags": ["Hierarchical Corn Kernel Classification", "Convolutional Vision Transformer", "Computer Vision"],
     "description": "A multi-stage framework for automated corn kernel quality assessment, achieving up to 94.11% accuracy across purity, shape, and embryo orientation tasks. Deployed as a lightweight web app, offering a practical solution for seed certification.",
     "link": "https://doi.org/10.3390/computers15010002",
@@ -159,8 +159,8 @@
     "title": "Identifying Bias in Deep Neural Networks Using Image Transforms",
     "scholarLink": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=j9Iggx8AAAAJ&citation_for_view=j9Iggx8AAAAJ:d1gkVwhDpl0C",
     "category": "journal",
-    "year": "Jan 2024",
-    "venue": "Computers, MDPI",
+    "year": "2024",
+    "venue": "Computers, MDPI, 13(12), 341",
     "tags": ["Deep Learning", "Bias Detection", "Computer Vision"],
     "description": "CNNs often work as \"black boxes\" leading to hidden biases. This paper proposes techniques for identifying dataset biases using image transforms including Fourier and wavelet transforms.",
     "link": "https://doi.org/10.3390/computers13120341",

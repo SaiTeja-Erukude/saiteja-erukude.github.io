@@ -10,7 +10,6 @@
                     <p class="home-kicker">${escapeHtml(profile.role)}</p>
                     <h1>${escapeHtml(profile.name)}</h1>
                     <p class="home-headline">${escapeHtml(profile.hero.headline)}</p>
-                    <p class="home-summary">${escapeHtml(profile.hero.summary)}</p>
                 </div>
             </section>
         `;
@@ -48,6 +47,7 @@
         if (projects.status === "fulfilled") {
             const data = projects.value;
             values.projects = data.ecosystem.packages.length + data.tools.length + data.models.length + data.researchModels.length;
+            values.downloads = data.adoption?.value;
         }
         if (research.status === "fulfilled") {
             values.research = getResearchCounts(research.value).publications;
@@ -76,8 +76,8 @@
         return `
             <section class="home-adventure" id="beyond-work">
                 <div class="home-adventure-heading">
-                    <div><p>${escapeHtml(adventure.eyebrow)}</p><h2>${escapeHtml(adventure.title)}</h2></div>
-                    <p>${escapeHtml(adventure.description)}</p>
+                    <p>${escapeHtml(adventure.eyebrow)}</p>
+                    <h2>${escapeHtml(adventure.title)}</h2>
                 </div>
                 <div class="adventure-grid">${photos}</div>
             </section>`;

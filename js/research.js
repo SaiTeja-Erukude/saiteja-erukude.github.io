@@ -3,6 +3,8 @@
     const patentsGrid = document.getElementById("patents-grid");
     const papersGrid = document.getElementById("papers-grid");
     const postersGrid = document.getElementById("posters-grid");
+    const serviceContent = document.getElementById("service-content");
+    const writingGrid = document.getElementById("writing-grid");
     const { escapeHtml, loadJson, renderError, getResearchCounts } = window.portfolio;
 
     function externalAttrs(href) {
@@ -144,6 +146,38 @@
         </article>`;
     }
 
+    async function renderResearchProfile() {
+        try {
+            const { researchProfile: profile } = await loadJson("data/profile.json");
+            const service = profile.service;
+            document.getElementById("service-date").textContent = profile.asOf;
+            serviceContent.innerHTML = `
+                <article class="research-info-card">
+                    <dl class="service-metrics">
+                        <div><dt>Peer-review rounds</dt><dd>${escapeHtml(service.reviewRounds)}</dd></div>
+                        <div><dt>Unique manuscripts</dt><dd>${escapeHtml(service.manuscripts)}</dd></div>
+                        <div><dt>Journals</dt><dd>${escapeHtml(service.journals)}</dd></div>
+                        <div><dt>Conferences</dt><dd>${escapeHtml(service.conferences)}</dd></div>
+                        <div><dt>Hackathon project evaluations</dt><dd>${escapeHtml(service.hackathonEvaluations)}</dd></div>
+                    </dl>
+                    <p>Scientific peer review includes ${escapeHtml(service.journalNames.join(", "))}. I have completed ${escapeHtml(service.appliedSoftComputingReviews)} reviews for Applied Soft Computing through repeated editorial invitations, evaluating originality, methodology, experimental evidence, and technical soundness.</p>
+                    <p>I have also served as a judge for technology hackathons hosted through Devpost.</p>
+                    <a class="publication-action secondary" href="${escapeHtml(service.profileUrl)}"${externalAttrs(service.profileUrl)}>Web of Science reviewer profile <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                </article>`;
+            writingGrid.innerHTML = profile.writing.map((item) => `
+                <article class="research-info-card">
+                    <h3>${escapeHtml(item.title)}</h3>
+                    <p>${escapeHtml(item.description)}</p>
+                    <a class="publication-action secondary" href="${escapeHtml(item.href)}"${externalAttrs(item.href)}>${escapeHtml(item.linkLabel)} <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                </article>`).join("");
+        } catch (error) {
+            renderError(serviceContent, "Professional service details could not be loaded.");
+            renderError(writingGrid, "Technical writing details could not be loaded.");
+            console.error(error);
+        }
+    }
+
+    const profilePromise = renderResearchProfile();
     try {
         const records = await loadJson("data/research.json");
         const counts = getResearchCounts(records);
@@ -151,7 +185,11 @@
         const patents = records.filter((item) => item.category === "patent");
         const papers = records.filter((item) => ["journal", "conference", "thesis"].includes(item.category));
         const posters = records.filter((item) => item.category === "poster");
+        const firstAuthorCount = papers.filter((item) =>
+            item.category !== "thesis" && authorsByTitle[item.title]?.split(", ")[0] === "Sai Teja Erukude"
+        ).length;
 
+        document.getElementById("research-summary").textContent = `${counts.publications} scholarly publications, including ${firstAuthorCount} as first author, and research in trustworthy AI, cybersecurity, model reliability, and explainability.`;
         document.getElementById("books-count").textContent = `${books.length} published`;
         document.getElementById("patents-count").textContent = patents.length ? `${patents.length} on record` : "Patent record";
         document.getElementById("papers-count").textContent = `${counts.journals} journal articles · ${counts.conferences} conference papers · ${counts.theses} ${counts.theses === 1 ? "thesis" : "theses"}`;
@@ -165,4 +203,5 @@
         renderError(postersGrid, "Poster records could not be loaded.");
         console.error(error);
     }
+    await profilePromise;
 })();
