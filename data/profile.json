@@ -115,12 +115,16 @@
     "title": "Industry & research.",
     "facts": [
       {
-        "label": "graduate education",
-        "value": "M.S. Computer Science, Kansas State University (4.0/4.0 GPA)"
+        "label": "enterprise AI impact",
+        "value": "10+ initiatives across 3 business units, delivering multi-million-dollar value"
+      },
+      {
+        "label": "upstream security fixes",
+        "value": "Authored patches shipped in Hugging Face Datasets, MLflow & Frictionless"
       },
       {
         "label": "academic service",
-        "value": "127 peer-review rounds across 96 unique manuscripts (December 2026)"
+        "value": "127 review rounds · 96 manuscripts · 18 journals · 7 conferences"
       }
     ],
     "paragraphs": [
