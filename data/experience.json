@@ -2,16 +2,17 @@
   "items": [
     {
       "role": "Senior Data Scientist",
-      "organization": "Koch Ag & Energy Solutions",
+      "organization": "Koch Ag & Energy Solutions, LLC",
       "location": "Wichita, KS",
       "period": "May 2024 – Present",
+      "organizationPeriod": "May 2024 – Present",
       "previousRoles": [
         { "role": "Data Scientist", "period": "Jan 2025 – Oct 2026" },
         { "role": "Data Scientist Intern and Co-op", "period": "May–Dec 2024" }
       ],
-      "summary": "Promoted in November 2026. I architect and expand the shared enterprise AI foundation I built from the ground up and serve as primary technical owner of business-critical initiatives across fertilizer, energy, and trading, as well as cross-functional cybersecurity and IT teams.",
+      "summary": "I built the shared enterprise AI foundation from the ground up and serve as its primary technical owner. It supports business-critical work across fertilizer, energy, and trading, along with the cybersecurity and IT teams.",
       "outcomes": [
-        "10+ · Business-critical initiatives owned",
+        "10+ · Business-critical initiatives supported",
         "3 · Business units supported",
         "Multi-million-dollar · Realized business value"
       ],
@@ -23,15 +24,15 @@
         },
         {
           "title": "Industrial AI & operational value",
-          "impact": "Delivered AI for industrial alert diagnosis, intelligent asset management, natural gas pipeline intelligence (including automated notice tracking), and operational analysis."
+          "impact": "Delivered production AI systems for industrial diagnosis, intelligent asset management, natural gas pipeline intelligence, and operational decision-making."
         },
         {
           "title": "Enterprise vulnerability research",
-          "impact": "Developed a KAES-specific vulnerability discovery capability. Responsibly reported 15+ zero-day vulnerabilities across three vendors, with fixes for nine released by two vendors as of December 2026."
+          "impact": "Started an internal vulnerability research program with leadership support after applying my independent research to third-party software used by KAES. I responsibly reported 15+ previously unknown vulnerabilities across three vendors. Two vendors released fixes for nine by December 2026."
         },
         {
           "title": "Agentic AI security",
-          "impact": "Lead preventive screening of AI agent skills for potentially malicious instructions and code to reduce risks from untrusted agent extensions."
+          "impact": "Lead the development of preventive security screening for AI agent skills to reduce software supply chain risks in generative and agentic AI."
         },
         {
           "title": "Software supply chain impact",
@@ -48,7 +49,7 @@
       "organization": "Kansas State University",
       "location": "Manhattan, KS",
       "period": "Academic terms, 2023–2024",
-      "summary": "Supported CC 210 and CC 710, teaching Java and Python to university students and helping K–12 educators build foundational computing skills to teach in their own classrooms. Developed and migrated course materials to Canvas, led help sessions, and evaluated assignments and exams.",
+      "summary": "Supported Java and Python instruction in CC 210 and CC 710, including training for K–12 educators preparing to teach computer science in their own classrooms. Developed course materials, led help sessions, and evaluated assignments and exams.",
       "outcomes": [],
       "tags": []
     },
@@ -57,7 +58,7 @@
       "organization": "Kansas State University",
       "location": "Manhattan, KS",
       "period": "May 2023 – Aug 2023",
-      "summary": "Conducted hypothesis-driven research on student performance across educational backgrounds to inform curriculum improvements. Built production data pipelines for university-wide student records and departmental software for ACM/IEEE curriculum mapping. Prepared and annotated agricultural image datasets and trained computer vision models for applied agricultural research.",
+      "summary": "Studied how student performance varied across educational backgrounds to inform curriculum development. Built production data pipelines and research software for university-wide educational analytics and ACM/IEEE curriculum mapping. Developed and annotated agricultural image datasets and trained computer vision models for applied agriculture research.",
       "outcomes": [],
       "tags": []
     },
@@ -66,8 +67,8 @@
       "organization": "Tata Consultancy Services",
       "location": "Hyderabad, India",
       "period": "Nov 2020 – Dec 2022",
-      "progression": "Assistant Systems Engineer Trainee → Systems Engineer, Digital Cadre · Promoted in approximately 3 months",
-      "summary": "Qualified for the TCS Digital Cadre on my first attempt. Delivered AEM-based enterprise features, integrated Okta authentication and secure document processing, and developed Java Sling models for REST integrations. Led a website redevelopment team and resolved critical software defects, earning client appreciation and strong performance evaluations.",
+      "progression": "Assistant Systems Engineer Trainee → Systems Engineer · Promoted through the TCS Digital Cadre six months after joining",
+      "summary": "Implemented Okta authentication, secure document processing, and enterprise integrations. Resolved critical production defects to improve application security, reliability, and performance. Led technical development for an enterprise website redevelopment, earning client appreciation and strong performance evaluations.",
       "outcomes": [],
       "tags": []
     },
@@ -76,7 +77,7 @@
       "organization": "TA Digital",
       "location": "Hyderabad, India",
       "period": "Feb 2020 – Jul 2020",
-      "summary": "Completed intensive software-development-lifecycle training and built full-stack web applications from the ground up. Applied Java Servlets, SQL, JavaScript, HTML, and CSS to translate requirements into working, end-to-end web experiences.",
+      "summary": "Completed an undergraduate software engineering internship. Trained in the software development lifecycle and built full-stack web applications using Java Servlets, SQL, JavaScript, HTML, and CSS.",
       "tags": []
     },
     {
@@ -84,7 +85,7 @@
       "organization": "XFab",
       "location": "Cairo, Egypt",
       "period": "Jun 2019 – Jul 2019",
-      "summary": "Completed an international internship through AIESEC's Global Entrepreneur Program. Programmed Arduino microcontrollers in C and developed electronics and IoT prototypes, including a solar-tracking system designed to maximize photovoltaic power generation. Worked with an international team on client requirements and product concepts.",
+      "summary": "Completed an international electronics and IoT internship through AIESEC in Cairo. Programmed Arduino microcontrollers in C and developed IoT prototypes, including a solar-tracking system.",
       "tags": []
     }
   ],
@@ -101,7 +102,7 @@
       "institution": "Bharat Institute of Engineering and Technology",
       "location": "India",
       "period": "Graduated Sep 2020",
-      "summary": "CGPA 8.19, tied for the highest in the graduating cohort. Recognized on the ECE Roll of Honour and invited to deliver guest lectures on placement preparation and interview skills.",
+      "summary": "CGPA 8.19, joint-highest reported CGPA. Recognized on the ECE Roll of Honour and invited to deliver guest lectures on placement preparation and interview skills.",
       "link": {
         "label": "ECE Roll of Honour",
         "href": "https://biet.ac.in/ece-roll-of-honour.php"

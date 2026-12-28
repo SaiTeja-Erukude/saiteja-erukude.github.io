@@ -67,6 +67,16 @@
     white-space: normal;
 }
 
+.selected-papers .research-info-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.selected-papers .research-info-card p {
+    flex: 1;
+}
+
 .service-metrics {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));

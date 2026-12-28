@@ -2,6 +2,7 @@
     const booksGrid = document.getElementById("books-grid");
     const patentsGrid = document.getElementById("patents-grid");
     const papersGrid = document.getElementById("papers-grid");
+    const selectedPapersGrid = document.getElementById("selected-papers");
     const postersGrid = document.getElementById("posters-grid");
     const serviceContent = document.getElementById("service-content");
     const writingGrid = document.getElementById("writing-grid");
@@ -104,6 +105,14 @@
         return ({ journal: "Journal article", conference: "Conference paper", thesis: "Master's thesis" })[category] || "Research work";
     }
 
+    function renderSelectedPaper(paper) {
+        return `<article class="research-info-card">
+            <h3>${escapeHtml(paper.title)}</h3>
+            <p>${escapeHtml(paper.venue)} · ${escapeHtml(paper.year)}</p>
+            <a class="publication-action secondary" href="${escapeHtml(paper.link)}"${externalAttrs(paper.link)}>Read paper <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+        </article>`;
+    }
+
     function renderPaper(paper, index) {
         const authors = authorsByTitle[paper.title] || "Sai Teja Erukude";
         const figure = figuresByTitle[paper.title];
@@ -184,6 +193,7 @@
         const books = records.filter((item) => item.category === "book");
         const patents = records.filter((item) => item.category === "patent");
         const papers = records.filter((item) => ["journal", "conference", "thesis"].includes(item.category));
+        const selectedPapers = papers.filter((item) => item.featured && item.link && !item.disabled);
         const posters = records.filter((item) => item.category === "poster");
         const firstAuthorCount = papers.filter((item) =>
             item.category !== "thesis" && authorsByTitle[item.title]?.split(", ")[0] === "Sai Teja Erukude"
@@ -194,12 +204,17 @@
         document.getElementById("patents-count").textContent = patents.length ? `${patents.length} on record` : "Patent record";
         document.getElementById("papers-count").textContent = `${counts.journals} journal articles · ${counts.conferences} conference papers · ${counts.theses} ${counts.theses === 1 ? "thesis" : "theses"}`;
         document.getElementById("posters-count").textContent = `${posters.length} presented`;
+        selectedPapersGrid.innerHTML = selectedPapers.map(renderSelectedPaper).join("");
+        selectedPapersGrid.closest("section").hidden = !selectedPapers.length;
         booksGrid.innerHTML = books.length ? books.map(renderBook).join("") : '<p class="disclosures-empty">Published books will appear here.</p>';
         patentsGrid.innerHTML = patents.length ? patents.map(renderPatent).join("") : '<article class="patent-card patent-placeholder"><div class="patent-body"><p class="publication-type">Patent</p><h3>Patent details coming soon.</h3><p>This space is reserved for the title, filing number, status, and official record.</p></div><aside class="patent-visual"><span>IPO</span><strong>--</strong><small>Patent record</small></aside></article>';
         papersGrid.innerHTML = papers.map(renderPaper).join("");
         postersGrid.innerHTML = posters.length ? posters.map(renderPoster).join("") : '<p class="disclosures-empty">Poster presentations will appear here.</p>';
     } catch (error) {
+        renderError(selectedPapersGrid, "Selected papers could not be loaded.");
         renderError(booksGrid, "Research records could not be loaded.");
+        renderError(patentsGrid, "Patent records could not be loaded.");
+        renderError(papersGrid, "Publications could not be loaded.");
         renderError(postersGrid, "Poster records could not be loaded.");
         console.error(error);
     }

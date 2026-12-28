@@ -1,6 +1,6 @@
 {
   "adoption": {
-    "value": "400,000+",
+    "value": "400K+",
     "asOf": "December 2026",
     "description": "Combined downloads and pulls of my open-source tools and models across PyPI, Ollama, and Hugging Face."
   },

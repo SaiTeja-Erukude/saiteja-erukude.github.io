@@ -70,7 +70,7 @@
                 </div>
                 <div class="experience-details">
                     <h2>${escapeHtml(item.role)}</h2>
-                    <p class="organization">${escapeHtml(item.organization)}</p>
+                    <p class="organization">${escapeHtml(item.organization)}${item.organizationPeriod ? ` · Company tenure ${escapeHtml(item.organizationPeriod)}` : ""}</p>
                     ${item.previousRoles?.length ? "" : renderRoleHistory(item)}
                     <p class="experience-summary">${escapeHtml(item.summary)}</p>
                     ${renderOutcomes(item.outcomes)}

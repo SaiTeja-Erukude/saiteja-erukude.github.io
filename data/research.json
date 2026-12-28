@@ -13,6 +13,7 @@
   },
   {
     "title": "Hybrid Vulnerability Discovery in the Wild: Automated Screening, Fine-Tuned LLMs, and Four Published CVEs",
+    "featured": true,
     "scholarLink": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=j9Iggx8AAAAJ&sortby=pubdate&citation_for_view=j9Iggx8AAAAJ:7PzlFSSx8tAC",
     "category": "journal",
     "year": "Oct 2026",
@@ -24,6 +25,7 @@
   },
   {
     "title": "Amplifying the imaging power of digital sky surveys with space telescopes data and generative AI",
+    "featured": true,
     "scholarLink": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=j9Iggx8AAAAJ&sortby=pubdate&citation_for_view=j9Iggx8AAAAJ:dhFuZR0502QC",
     "category": "journal",
     "year": "Aug 2026",
@@ -157,6 +159,7 @@
   },
   {
     "title": "Identifying Bias in Deep Neural Networks Using Image Transforms",
+    "featured": true,
     "scholarLink": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=j9Iggx8AAAAJ&citation_for_view=j9Iggx8AAAAJ:d1gkVwhDpl0C",
     "category": "journal",
     "year": "2024",
