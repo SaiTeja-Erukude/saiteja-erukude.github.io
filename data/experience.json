@@ -2,15 +2,15 @@
   "items": [
     {
       "role": "Senior Data Scientist",
-      "organization": "Koch Ag & Energy Solutions, LLC",
-      "location": "Wichita, KS",
-      "period": "May 2024 – Present",
+      "organization": "Koch Ag & Energy Solutions, LLC (KAES)",
+      "location": "Wichita, Kansas, USA",
+      "period": "Nov 2026 – Present",
       "organizationPeriod": "May 2024 – Present",
       "previousRoles": [
         { "role": "Data Scientist", "period": "Jan 2025 – Oct 2026" },
         { "role": "Data Scientist Intern and Co-op", "period": "May–Dec 2024" }
       ],
-      "summary": "I built the shared enterprise AI foundation from the ground up and serve as its primary technical owner. It supports business-critical work across fertilizer, energy, and trading, along with the cybersecurity and IT teams.",
+      "summary": "I built the shared enterprise AI foundation from the ground up and serve as its primary technical owner. It supports more than ten business-critical initiatives across fertilizer, energy, and trading, as well as cybersecurity and IT.",
       "outcomes": [
         "10+ · Business-critical initiatives supported",
         "3 · Business units supported",
@@ -19,56 +19,57 @@
       "tags": [],
       "highlights": [
         {
-          "title": "Shared AI foundation",
-          "impact": "Integrate reusable authorization, access controls, secure tool interactions, evaluations, human review, audit logging, and monitoring into production AI systems."
+          "title": "Enterprise AI security & reliability",
+          "impact": "Established reusable security and reliability controls for enterprise and agentic AI, including authorization, access controls, secure tool interactions, systematic evaluations, human oversight, audit logging, and monitoring."
         },
         {
           "title": "Industrial AI & operational value",
-          "impact": "Delivered production AI systems for industrial diagnosis, intelligent asset management, natural gas pipeline intelligence, and operational decision-making."
+          "impact": "Delivered production AI systems for industrial diagnosis, intelligent asset management, natural gas pipeline intelligence, and operational decision-making, generating multi-million-dollar business value."
         },
         {
           "title": "Enterprise vulnerability research",
-          "impact": "Started an internal vulnerability research program with leadership support after applying my independent research to third-party software used by KAES. I responsibly reported 15+ previously unknown vulnerabilities across three vendors. Two vendors released fixes for nine by December 2026."
+          "impact": "Established a vulnerability research capability with leadership support after demonstrating how my independent security research applied to third-party software used by KAES."
         },
         {
-          "title": "Agentic AI security",
-          "impact": "Lead the development of preventive security screening for AI agent skills to reduce software supply chain risks in generative and agentic AI."
+          "title": "Responsible disclosure & remediation",
+          "impact": "Discovered and responsibly reported 15+ previously unknown vulnerabilities across three vendors. Two vendors released software updates that remediated nine vulnerabilities."
         },
         {
-          "title": "Software supply chain impact",
-          "impact": "Vendor software affected by the enterprise discoveries accounts for approximately 500 million cumulative downloads, a measure of software distribution."
+          "title": "AI agent skill security",
+          "impact": "Lead the development of preventive security screening for AI agent skills to address software supply chain risks in generative and agentic AI."
         },
         {
-          "title": "Digital innovation",
-          "impact": "Delivered shared developer and analytics-platform capabilities and 3D plant-data experiences for remote training and visualization."
+          "title": "Software distribution",
+          "impact": "The vendor software affected by these findings accounts for approximately 500 million cumulative downloads."
         }
       ]
     },
     {
       "role": "Graduate Teaching Assistant",
       "organization": "Kansas State University",
-      "location": "Manhattan, KS",
-      "period": "Academic terms, 2023–2024",
-      "summary": "Supported Java and Python instruction in CC 210 and CC 710, including training for K–12 educators preparing to teach computer science in their own classrooms. Developed course materials, led help sessions, and evaluated assignments and exams.",
+      "location": "Manhattan, Kansas, USA",
+      "period": "2023–2024",
+      "organizationPeriod": "Jan 2023 – Dec 2024",
+      "summary": "Supported Java and Python instruction in CC 210 and CC 710. Helped K–12 educators build the programming skills to teach computer science in their classrooms. Developed course materials, led help sessions, and evaluated assignments and exams.",
       "outcomes": [],
       "tags": []
     },
     {
       "role": "Graduate Research Assistant",
       "organization": "Kansas State University",
-      "location": "Manhattan, KS",
+      "location": "Manhattan, Kansas, USA",
       "period": "May 2023 – Aug 2023",
-      "summary": "Studied how student performance varied across educational backgrounds to inform curriculum development. Built production data pipelines and research software for university-wide educational analytics and ACM/IEEE curriculum mapping. Developed and annotated agricultural image datasets and trained computer vision models for applied agriculture research.",
+      "summary": "Conducted hypothesis-driven research on student performance across educational backgrounds to inform curriculum development and educational decisions. Built production data pipelines and research software for university-wide educational analytics and ACM/IEEE curriculum mapping. Developed and annotated agricultural image datasets and trained computer vision models for applied AI research.",
       "outcomes": [],
       "tags": []
     },
     {
       "role": "Systems Engineer",
-      "organization": "Tata Consultancy Services",
+      "organization": "Tata Consultancy Services (TCS)",
       "location": "Hyderabad, India",
       "period": "Nov 2020 – Dec 2022",
-      "progression": "Assistant Systems Engineer Trainee → Systems Engineer · Promoted through the TCS Digital Cadre six months after joining",
-      "summary": "Implemented Okta authentication, secure document processing, and enterprise integrations. Resolved critical production defects to improve application security, reliability, and performance. Led technical development for an enterprise website redevelopment, earning client appreciation and strong performance evaluations.",
+      "progression": "Assistant Systems Engineer Trainee → Systems Engineer · Earned an accelerated promotion through the TCS Digital Cadre within about six months of joining",
+      "summary": "Designed and implemented Okta authentication, secure document processing, and enterprise integrations. Resolved critical production defects to improve application security, reliability, and performance. Led technical development for an enterprise website redevelopment, earning client appreciation and strong performance evaluations.",
       "outcomes": [],
       "tags": []
     },

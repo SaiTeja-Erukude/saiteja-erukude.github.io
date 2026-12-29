@@ -6,7 +6,15 @@
     const postersGrid = document.getElementById("posters-grid");
     const serviceContent = document.getElementById("service-content");
     const writingGrid = document.getElementById("writing-grid");
+    const contents = document.querySelector(".research-contents");
     const { escapeHtml, loadJson, renderError, getResearchCounts } = window.portfolio;
+
+    contents.addEventListener("click", (event) => {
+        const link = event.target.closest('a[href^="#"]');
+        if (link && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) {
+            contents.open = false;
+        }
+    });
 
     function externalAttrs(href) {
         return href && /^https?:\/\//.test(href) ? ' target="_blank" rel="noopener noreferrer"' : "";
@@ -167,10 +175,9 @@
                         <div><dt>Unique manuscripts</dt><dd>${escapeHtml(service.manuscripts)}</dd></div>
                         <div><dt>Journals</dt><dd>${escapeHtml(service.journals)}</dd></div>
                         <div><dt>Conferences</dt><dd>${escapeHtml(service.conferences)}</dd></div>
-                        <div><dt>Hackathon project evaluations</dt><dd>${escapeHtml(service.hackathonEvaluations)}</dd></div>
+                        <div><dt>Hackathons judged</dt><dd>${escapeHtml(service.hackathonsJudged)}</dd></div>
                     </dl>
                     <p>Scientific peer review includes ${escapeHtml(service.journalNames.join(", "))}. I have completed ${escapeHtml(service.appliedSoftComputingReviews)} reviews for Applied Soft Computing through repeated editorial invitations, evaluating originality, methodology, experimental evidence, and technical soundness.</p>
-                    <p>I have also served as a judge for technology hackathons hosted through Devpost.</p>
                     <a class="publication-action secondary" href="${escapeHtml(service.profileUrl)}"${externalAttrs(service.profileUrl)}>Web of Science reviewer profile <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
                 </article>`;
             writingGrid.innerHTML = profile.writing.map((item) => `
@@ -206,6 +213,7 @@
         document.getElementById("posters-count").textContent = `${posters.length} presented`;
         selectedPapersGrid.innerHTML = selectedPapers.map(renderSelectedPaper).join("");
         selectedPapersGrid.closest("section").hidden = !selectedPapers.length;
+        contents.querySelector('a[href="#selected-papers-title"]').closest("li").hidden = !selectedPapers.length;
         booksGrid.innerHTML = books.length ? books.map(renderBook).join("") : '<p class="disclosures-empty">Published books will appear here.</p>';
         patentsGrid.innerHTML = patents.length ? patents.map(renderPatent).join("") : '<article class="patent-card content-card patent-placeholder"><div class="patent-body"><p class="publication-type">Patent</p><h3>Patent details coming soon.</h3><p>This space is reserved for the title, filing number, status, and official record.</p></div><aside class="patent-visual"><span>IPO</span><strong>--</strong><small>Patent record</small></aside></article>';
         papersGrid.innerHTML = papers.map(renderPaper).join("");
@@ -219,4 +227,9 @@
         console.error(error);
     }
     await profilePromise;
+
+    const target = document.getElementById(window.location.hash.slice(1));
+    if (target?.matches(".research-medium-heading h2")) {
+        target.scrollIntoView({ block: "start", behavior: "instant" });
+    }
 })();

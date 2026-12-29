@@ -70,13 +70,12 @@
                 </div>
                 <div class="experience-details">
                     <h2>${escapeHtml(item.role)}</h2>
-                    <p class="organization">${escapeHtml(item.organization)}${item.organizationPeriod ? ` · Company tenure ${escapeHtml(item.organizationPeriod)}` : ""}</p>
-                    ${item.previousRoles?.length ? "" : renderRoleHistory(item)}
+                    <p class="organization">${escapeHtml(item.organization)}${item.organizationPeriod ? ` · Tenure ${escapeHtml(item.organizationPeriod)}` : ""}</p>
+                    ${renderRoleHistory(item)}
                     <p class="experience-summary">${escapeHtml(item.summary)}</p>
                     ${renderOutcomes(item.outcomes)}
                     ${item.tags?.length ? `<div class="tag-list">${renderTags(item.tags)}</div>` : ""}
                     ${item.period.toLowerCase().includes("present") ? renderHighlights(item.highlights) : ""}
-                    ${item.previousRoles?.length ? renderRoleHistory(item) : ""}
                 </div>
             </article>
         `).join("")}</div>

@@ -19,7 +19,7 @@
             <ul class="nav-links">
                 <li><a href="index.html">Home</a></li>
                 <li><a href="experience.html">Experience</a></li>
-                <li><a href="research.html" class="active">Research</a></li>
+                <li><a href="research.html" class="active" aria-current="page">Research</a></li>
                 <li><a href="disclosures.html">Disclosures</a></li>
                 <li><a href="projects.html">Open Source</a></li>
                 <li><a href="connect.html">Connect</a></li>
@@ -32,35 +32,49 @@
             <h1>IP &amp; Research</h1>
             <p id="research-summary">Research in trustworthy AI, cybersecurity, model reliability, and explainability.</p>
         </section>
+        <details class="research-contents">
+            <summary>On this page</summary>
+            <nav aria-label="Research sections">
+                <ul>
+                    <li><a href="#selected-papers-title">Selected papers</a></li>
+                    <li><a href="#patents-title">Patent application</a></li>
+                    <li><a href="#papers-title">Full publication list</a></li>
+                    <li><a href="#books-title">Books</a></li>
+                    <li><a href="#posters-title">Poster presentations</a></li>
+                    <li><a href="#service-title">Peer review &amp; professional service</a></li>
+                    <li><a href="#writing-title">Technical writing</a></li>
+                </ul>
+            </nav>
+        </details>
         <section class="research-medium" aria-labelledby="selected-papers-title">
             <div class="research-medium-heading">
-                <h2 id="selected-papers-title">Selected papers</h2>
+                <h2 id="selected-papers-title" tabindex="-1">Selected papers</h2>
                 <a class="publication-action secondary" href="#papers-title">Full publication list <i class="fas fa-arrow-down" aria-hidden="true"></i></a>
             </div>
             <div class="research-info-grid selected-papers" id="selected-papers"></div>
         </section>
         <section class="research-medium" aria-labelledby="patents-title">
-            <div class="research-medium-heading"><h2 id="patents-title">Patent application</h2><p id="patents-count"></p></div>
+            <div class="research-medium-heading"><h2 id="patents-title" tabindex="-1">Patent application</h2><p id="patents-count"></p></div>
             <div class="patent-grid" id="patents-grid"></div>
         </section>
         <section class="research-medium papers-section" aria-labelledby="papers-title">
-            <div class="research-medium-heading"><h2 id="papers-title">Full publication list</h2><p id="papers-count"></p></div>
+            <div class="research-medium-heading"><h2 id="papers-title" tabindex="-1">Full publication list</h2><p id="papers-count"></p></div>
             <div class="publication-cards" id="papers-grid"></div>
         </section>
         <section class="research-medium" aria-labelledby="books-title">
-            <div class="research-medium-heading"><h2 id="books-title">Books</h2><p id="books-count"></p></div>
+            <div class="research-medium-heading"><h2 id="books-title" tabindex="-1">Books</h2><p id="books-count"></p></div>
             <div class="book-grid" id="books-grid"></div>
         </section>
         <section class="research-medium poster-section" aria-labelledby="posters-title">
-            <div class="research-medium-heading"><h2 id="posters-title">Poster presentations</h2><p id="posters-count"></p></div>
+            <div class="research-medium-heading"><h2 id="posters-title" tabindex="-1">Poster presentations</h2><p id="posters-count"></p></div>
             <div class="publication-cards" id="posters-grid"></div>
         </section>
         <section class="research-medium" aria-labelledby="service-title">
-            <div class="research-medium-heading"><h2 id="service-title">Peer review &amp; professional service</h2><p id="service-date"></p></div>
+            <div class="research-medium-heading"><h2 id="service-title" tabindex="-1">Peer review &amp; professional service</h2><p id="service-date"></p></div>
             <div id="service-content"></div>
         </section>
         <section class="research-medium" aria-labelledby="writing-title">
-            <div class="research-medium-heading"><h2 id="writing-title">Technical writing</h2></div>
+            <div class="research-medium-heading"><h2 id="writing-title" tabindex="-1">Technical writing</h2></div>
             <div class="research-info-grid" id="writing-grid"></div>
         </section>
     </main>

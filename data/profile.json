@@ -116,7 +116,7 @@
     "facts": [
       {
         "label": "enterprise AI impact",
-        "value": "10+ initiatives across 3 business units, delivering multi-million-dollar value"
+        "value": "10+ initiatives across three business units, with multi-million-dollar business value realized"
       },
       {
         "label": "upstream security fixes",
@@ -128,7 +128,7 @@
       }
     ],
     "paragraphs": [
-      "At Koch Ag & Energy Solutions, I architect and expand the shared enterprise AI foundation and lead the development of secure, reliable AI systems for industrial operations and business decision-making.",
+      "At Koch Ag & Energy Solutions, I built the shared enterprise AI foundation and serve as its primary technical owner. I lead the development of secure, reliable AI systems for industrial operations and business decision-making.",
       "In my independent research, I developed a vulnerability discovery methodology combining automated screening, two specialized language models, and human verification. By December 2026, this work had resulted in seven released fixes, including three upstream security patches I authored.",
       "My academic research also examines model bias, reliability, and explainability. I created RAI Check, an open-source suite that helps developers assess security, fairness, and robustness across machine learning, generative AI, and agentic AI systems."
     ],
@@ -178,7 +178,7 @@
       "journals": 18,
       "conferences": 7,
       "appliedSoftComputingReviews": 53,
-      "hackathonEvaluations": 120,
+      "hackathonsJudged": 6,
       "journalNames": ["Applied Soft Computing", "Pattern Recognition", "Artificial Intelligence Review", "International Journal of Human-Computer Interaction"],
       "profileUrl": "https://www.webofscience.com/wos/author/record/LUY-8596-2024"
     },
