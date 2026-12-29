@@ -26,7 +26,7 @@
                     <p class="contact-location"><i class="fas fa-location-dot" aria-hidden="true"></i>Based in ${escapeHtml(profile.location)}</p>
                 </section>
 
-                <section class="contact-directory" aria-labelledby="contact-directory-title">
+                <section class="contact-directory content-card" aria-labelledby="contact-directory-title">
                     <div class="contact-directory-heading">
                         <p class="contact-kicker">Research &amp; professional profiles</p>
                         <h2 id="contact-directory-title">Elsewhere online</h2>

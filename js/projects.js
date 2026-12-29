@@ -109,7 +109,7 @@
     }
 
     function renderToolCard(tool) {
-        return `<article class="project-card">
+        return `<article class="project-card content-card">
             <div class="project-card-top"><p>${escapeHtml(tool.category)}</p></div>
             <h3>${escapeHtml(tool.name)}</h3>
             <p class="project-description">${escapeHtml(tool.description)}</p>
@@ -121,7 +121,7 @@
 
     function renderModelCard(model, platform) {
         const command = renderCommand(model.command);
-        return `<article class="model-card">
+        return `<article class="model-card content-card">
             <div class="model-card-top"><span>${escapeHtml(platform)}</span></div>
             <h3>${escapeHtml(model.name)}</h3>
             <p>${escapeHtml(model.description)}</p>

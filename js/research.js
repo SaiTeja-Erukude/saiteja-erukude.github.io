@@ -38,7 +38,7 @@
         const titleWords = book.title.split(" ").slice(0, 5).join(" ");
         const links = book.links?.length ? book.links : [{ label: book.linkLabel || "View book", href: book.link }];
 
-        return `<article class="book-card">
+        return `<article class="book-card content-card">
             <div class="book-copy">
                 <h3>${escapeHtml(book.title)}</h3>
                 <p class="research-meta">${escapeHtml(book.venue)} - ${escapeHtml(book.year)}</p>
@@ -51,7 +51,7 @@
     }
 
     function renderPatent(patent) {
-        return `<article class="patent-card">
+        return `<article class="patent-card content-card">
             <div class="patent-body">
                 <h3>${escapeHtml(patent.title)}</h3>
                 ${patent.priorityDate ? `<p class="patent-reference">Priority date: ${escapeHtml(patent.priorityDate)}</p>` : ""}
@@ -106,7 +106,7 @@
     }
 
     function renderSelectedPaper(paper) {
-        return `<article class="research-info-card">
+        return `<article class="research-info-card content-card">
             <h3>${escapeHtml(paper.title)}</h3>
             <p>${escapeHtml(paper.venue)} · ${escapeHtml(paper.year)}</p>
             <a class="publication-action secondary" href="${escapeHtml(paper.link)}"${externalAttrs(paper.link)}>Read paper <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
@@ -121,7 +121,7 @@
             : `<a class="publication-action" href="${escapeHtml(paper.link)}"${externalAttrs(paper.link)}>Paper <i class="fas fa-arrow-up-right-from-square"></i></a>`;
         const scholarAction = paper.scholarLink ? `<a class="publication-action secondary" href="${escapeHtml(paper.scholarLink)}"${externalAttrs(paper.scholarLink)}>Scholar <i class="fas fa-arrow-up-right-from-square"></i></a>` : "";
 
-        return `<article class="publication-card${paper.disabled ? " is-pending" : ""}">
+        return `<article class="publication-card content-card${paper.disabled ? " is-pending" : ""}">
             <div class="publication-copy">
                 <p class="publication-type">${escapeHtml(publicationType(paper.category))}</p>
                 <h3>${escapeHtml(paper.title)}</h3>
@@ -141,7 +141,7 @@
     }
 
     function renderPoster(poster) {
-        return `<article class="publication-card poster-card">
+        return `<article class="publication-card content-card poster-card">
             <div class="publication-copy">
                 <h3>${escapeHtml(poster.title)}</h3>
                 <p class="publication-authors">${renderAuthors(poster.authors || "Sai Teja Erukude")}</p>
@@ -161,7 +161,7 @@
             const service = profile.service;
             document.getElementById("service-date").textContent = profile.asOf;
             serviceContent.innerHTML = `
-                <article class="research-info-card">
+                <article class="research-info-card content-card">
                     <dl class="service-metrics">
                         <div><dt>Peer-review rounds</dt><dd>${escapeHtml(service.reviewRounds)}</dd></div>
                         <div><dt>Unique manuscripts</dt><dd>${escapeHtml(service.manuscripts)}</dd></div>
@@ -174,7 +174,7 @@
                     <a class="publication-action secondary" href="${escapeHtml(service.profileUrl)}"${externalAttrs(service.profileUrl)}>Web of Science reviewer profile <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
                 </article>`;
             writingGrid.innerHTML = profile.writing.map((item) => `
-                <article class="research-info-card">
+                <article class="research-info-card content-card">
                     <h3>${escapeHtml(item.title)}</h3>
                     <p>${escapeHtml(item.description)}</p>
                     <a class="publication-action secondary" href="${escapeHtml(item.href)}"${externalAttrs(item.href)}>${escapeHtml(item.linkLabel)} <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
@@ -207,7 +207,7 @@
         selectedPapersGrid.innerHTML = selectedPapers.map(renderSelectedPaper).join("");
         selectedPapersGrid.closest("section").hidden = !selectedPapers.length;
         booksGrid.innerHTML = books.length ? books.map(renderBook).join("") : '<p class="disclosures-empty">Published books will appear here.</p>';
-        patentsGrid.innerHTML = patents.length ? patents.map(renderPatent).join("") : '<article class="patent-card patent-placeholder"><div class="patent-body"><p class="publication-type">Patent</p><h3>Patent details coming soon.</h3><p>This space is reserved for the title, filing number, status, and official record.</p></div><aside class="patent-visual"><span>IPO</span><strong>--</strong><small>Patent record</small></aside></article>';
+        patentsGrid.innerHTML = patents.length ? patents.map(renderPatent).join("") : '<article class="patent-card content-card patent-placeholder"><div class="patent-body"><p class="publication-type">Patent</p><h3>Patent details coming soon.</h3><p>This space is reserved for the title, filing number, status, and official record.</p></div><aside class="patent-visual"><span>IPO</span><strong>--</strong><small>Patent record</small></aside></article>';
         papersGrid.innerHTML = papers.map(renderPaper).join("");
         postersGrid.innerHTML = posters.length ? posters.map(renderPoster).join("") : '<p class="disclosures-empty">Poster presentations will appear here.</p>';
     } catch (error) {

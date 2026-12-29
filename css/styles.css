@@ -214,6 +214,32 @@ footer {
     padding: 22px 0 8px;
 }
 
+.content-card {
+    min-width: 0;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--surface);
+    padding: 20px;
+    box-shadow: var(--shadow);
+    transition: border-color .2s, transform .2s;
+}
+
+.content-card:has(:focus-visible) {
+    border-color: var(--accent);
+}
+
+@media (hover: hover) {
+    .content-card:hover {
+        border-color: rgba(8, 126, 148, .42);
+    }
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .content-card:hover {
+        transform: translateY(-1px);
+    }
+}
+
 .tag-list,
 .publication-tags,
 .certificate-tags {
@@ -362,6 +388,10 @@ footer {
 @media (max-width: 820px) {
     :root {
         --small-label-size: .75rem;
+    }
+
+    .content-card {
+        padding: 16px;
     }
 
     .action-button,

@@ -258,21 +258,8 @@
 .project-card,
 .model-card {
     display: flex;
-    min-width: 0;
     min-height: 275px;
     flex-direction: column;
-    border: 1px solid var(--line);
-    border-radius: var(--radius);
-    background: var(--surface);
-    padding: 19px;
-    box-shadow: var(--shadow);
-    transition: border-color .2s, transform .2s;
-}
-
-.project-card:hover,
-.model-card:hover {
-    border-color: rgba(8, 126, 148, .42);
-    transform: translateY(-1px);
 }
 
 .project-card-top,
